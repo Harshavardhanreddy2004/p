@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Inquiry Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="header-content">
+                <div class="bot-avatar">🎓</div>
+                <div class="header-text">
+                    <h1>Admission Assistant</h1>
+                    <p class="status">
+                        <span class="status-dot"></span>
+                        Online - Ready to help
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chat Messages Area -->
+        <div class="chat-messages" id="chatMessages">
+            <!-- Welcome Message -->
+            <div class="message bot-message">
+                <div class="message-avatar">🤖</div>
+                <div class="message-content">
+                    <div class="message-text">
+                        <p><strong>Welcome to our Admission Inquiry System!</strong></p>
+                        <p>I'm here to help you 24/7 with information about:</p>
+                        <ul>
+                            <li>📚 Courses and Programs</li>
+                            <li>✅ Eligibility Criteria</li>
+                            <li>💰 Fee Structure</li>
+                            <li>📋 Admission Procedures</li>
+                            <li>📄 Required Documents</li>
+                            <li>📅 Important Deadlines</li>
+                            <li>🏆 Scholarships</li>
+                            <li>📞 Contact Information</li>
+                        </ul>
+                        <p>Feel free to ask me anything about admissions!</p>
+                    </div>
+                    <div class="message-time">Just now</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Suggestions -->
+        <div class="quick-suggestions" id="quickSuggestions">
+            <div class="suggestions-label">Quick Questions:</div>
+            <button class="suggestion-btn" onclick="sendQuickMessage('What courses do you offer?')">
+                📚 Courses
+            </button>
+            <button class="suggestion-btn" onclick="sendQuickMessage('What are the eligibility criteria?')">
+                ✅ Eligibility
+            </button>
+            <button class="suggestion-btn" onclick="sendQuickMessage('What is the fee structure?')">
+                💰 Fees
+            </button>
+            <button class="suggestion-btn" onclick="sendQuickMessage('How do I apply?')">
+                📋 Application
+            </button>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-area">
+            <div class="input-container">
+                <textarea 
+                    id="userInput" 
+                    placeholder="Type your question here..." 
+                    rows="1"
+                    onkeypress="handleKeyPress(event)"
+                ></textarea>
+                <button id="sendButton" onclick="sendMessage()">
+                    <span class="send-icon">➤</span>
+                </button>
+            </div>
+            <div class="input-hint">
+                Press Enter to send • Shift + Enter for new line
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Indicator -->
+    <div class="loading-indicator" id="loadingIndicator" style="display: none;">
+        <div class="typing-indicator">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

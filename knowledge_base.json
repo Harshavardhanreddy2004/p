@@ -1,0 +1,74 @@
+{
+  "greeting": {
+    "patterns": ["hi", "hello", "hey", "good morning", "good afternoon", "good evening", "greetings"],
+    "responses": [
+      "Hello! Welcome to our Admission Inquiry System. I'm here to help you with information about courses, eligibility, fees, and admission procedures. How can I assist you today?"
+    ]
+  },
+  "courses": {
+    "patterns": ["courses", "programs", "what courses", "available courses", "course offered", "programs offered", "degree programs", "what can i study"],
+    "responses": [
+      "We offer the following programs:\n\n📚 Undergraduate Programs:\n- Bachelor of Science (B.Sc.) in Computer Science\n- Bachelor of Engineering (B.E.) in various fields\n- Bachelor of Business Administration (BBA)\n- Bachelor of Arts (B.A.) in multiple specializations\n\n🎓 Postgraduate Programs:\n- Master of Science (M.Sc.)\n- Master of Business Administration (MBA)\n- Master of Engineering (M.E.)\n\n📖 Diploma Programs:\n- Various technical and professional diplomas\n\nWould you like details about any specific program?"
+    ]
+  },
+  "eligibility": {
+    "patterns": ["eligibility", "eligible", "qualification", "requirements", "criteria", "who can apply", "minimum marks", "percentage required"],
+    "responses": [
+      "Here are the general eligibility criteria:\n\n📝 Undergraduate Programs:\n- Completed 12th grade/High School\n- Minimum 50% aggregate marks\n- Specific subject requirements vary by program\n\n📝 Postgraduate Programs:\n- Relevant Bachelor's degree\n- Minimum 55% aggregate marks\n- Valid entrance exam score (where applicable)\n\n📝 Diploma Programs:\n- Completed 10th grade\n- Minimum 45% aggregate marks\n\nFor specific program requirements, please mention the course you're interested in."
+    ]
+  },
+  "fees": {
+    "patterns": ["fees", "fee structure", "cost", "tuition", "how much", "price", "charges", "payment", "affordable"],
+    "responses": [
+      "Our fee structure is as follows:\n\n💰 Undergraduate Programs:\n- Annual Tuition: $3,000 - $5,000\n- One-time Admission Fee: $200\n- Refundable Security Deposit: $500\n\n💰 Postgraduate Programs:\n- Annual Tuition: $4,000 - $7,000\n- One-time Admission Fee: $300\n- Refundable Security Deposit: $500\n\n💰 Diploma Programs:\n- Annual Tuition: $2,000 - $3,500\n- One-time Admission Fee: $150\n\n📌 Note: Fees vary by specialization. Scholarships and financial aid are available for eligible students.\n\nWould you like information about scholarships?"
+    ]
+  },
+  "admission_procedure": {
+    "patterns": ["admission procedure", "how to apply", "application process", "admission process", "enrollment process", "how do i apply", "apply", "application"],
+    "responses": [
+      "Our admission process is simple:\n\n📋 Step 1: Online Application\n- Visit our admission portal\n- Fill out the application form\n- Pay the application fee ($50)\n\n📋 Step 2: Document Submission\n- Upload required documents\n- Submit academic transcripts\n- Provide identity proof\n\n📋 Step 3: Entrance Exam (if applicable)\n- Appear for program-specific entrance test\n- Some programs may require interviews\n\n📋 Step 4: Merit List & Selection\n- Check merit list on our website\n- Selected candidates receive admission offer\n\n📋 Step 5: Fee Payment & Enrollment\n- Pay admission fees within deadline\n- Complete enrollment formalities\n- Receive student ID and course materials\n\nWould you like the link to our admission portal?"
+    ]
+  },
+  "documents": {
+    "patterns": ["documents", "documents required", "what documents", "papers needed", "certificates", "documentation"],
+    "responses": [
+      "Required documents for admission:\n\n📄 For All Applicants:\n- Completed application form\n- Birth certificate or age proof\n- Identity proof (Passport/National ID)\n- Recent passport-size photographs\n- Address proof\n\n📄 Academic Documents:\n- 10th grade mark sheet and certificate\n- 12th grade mark sheet and certificate (for UG)\n- Bachelor's degree certificates (for PG)\n- Transfer certificate from previous institution\n- Migration certificate (if applicable)\n\n📄 Additional Documents:\n- Caste/category certificate (if applicable)\n- Income certificate (for scholarships)\n- Medical fitness certificate\n\n📌 All documents should be attested copies. Originals will be verified during enrollment."
+    ]
+  },
+  "deadline": {
+    "patterns": ["deadline", "last date", "when", "application deadline", "admission deadline", "closing date", "important dates"],
+    "responses": [
+      "Important Admission Dates:\n\n📅 Academic Year 2026-27:\n\n- Application Start Date: March 1, 2026\n- Application Deadline: June 30, 2026\n- Entrance Exam Date: July 15-20, 2026\n- Merit List Announcement: July 30, 2026\n- Admission Confirmation Deadline: August 15, 2026\n- Classes Begin: September 1, 2026\n\n⏰ Late applications may be considered based on seat availability.\n\nWould you like to know about the admission process?"
+    ]
+  },
+  "scholarship": {
+    "patterns": ["scholarship", "financial aid", "discount", "concession", "merit scholarship", "need based"],
+    "responses": [
+      "Scholarship Opportunities:\n\n🏆 Merit-Based Scholarships:\n- 100% tuition waiver for top 5 rankers\n- 50% tuition waiver for students with 95%+ marks\n- 25% tuition waiver for students with 85%+ marks\n\n🏆 Need-Based Financial Aid:\n- Available for economically disadvantaged students\n- Income certificate required\n- Up to 60% fee concession\n\n🏆 Sports & Cultural Scholarships:\n- For state/national level achievers\n- 30-50% tuition fee waiver\n\n🏆 Special Category Scholarships:\n- SC/ST/OBC students\n- Differently-abled students\n- As per government regulations\n\n📝 Application: Submit scholarship form along with admission application and supporting documents."
+    ]
+  },
+  "contact": {
+    "patterns": ["contact", "phone", "email", "address", "location", "reach", "call", "visit"],
+    "responses": [
+      "Contact Information:\n\n📍 Address:\nXYZ Educational Institute\n123 University Road\nCity, State - 123456\n\n📞 Phone:\n- Admission Office: +1-234-567-8900\n- General Inquiries: +1-234-567-8901\n- Helpline: +1-234-567-8902\n\n📧 Email:\n- admissions@xyzedu.edu\n- info@xyzedu.edu\n\n🕐 Office Hours:\nMonday to Friday: 9:00 AM - 5:00 PM\nSaturday: 9:00 AM - 1:00 PM\nSunday: Closed\n\n🌐 Website: www.xyzedu.edu\n\nFeel free to reach out to us anytime!"
+    ]
+  },
+  "hostel": {
+    "patterns": ["hostel", "accommodation", "housing", "residence", "dormitory", "stay", "lodging"],
+    "responses": [
+      "Hostel & Accommodation:\n\n🏠 We provide separate hostel facilities for boys and girls:\n\n- Air-conditioned and non-AC rooms\n- 2/3/4 sharing options\n- 24/7 security and CCTV surveillance\n- Wi-Fi connectivity\n- Common room and recreational facilities\n- Mess facility with nutritious meals\n\n💰 Hostel Fees (Annual):\n- Non-AC (4 sharing): $1,200\n- Non-AC (2 sharing): $1,800\n- AC (2 sharing): $2,500\n\n📌 Mess charges: $800 per year (additional)\n\nHostel admission is subject to availability on a first-come, first-served basis."
+    ]
+  },
+  "farewell": {
+    "patterns": ["bye", "goodbye", "thanks", "thank you", "that's all", "no more questions", "exit"],
+    "responses": [
+      "Thank you for using our Admission Inquiry System! If you have any more questions in the future, feel free to ask. Best wishes for your admission journey! 🎓"
+    ]
+  },
+  "default": {
+    "patterns": [],
+    "responses": [
+      "I understand you have a question about admissions. I can help you with:\n\n- 📚 Course information\n- ✅ Eligibility criteria\n- 💰 Fee structure\n- 📋 Admission procedures\n- 📄 Required documents\n- 📅 Important deadlines\n- 🏆 Scholarships\n- 🏠 Hostel facilities\n- 📞 Contact information\n\nPlease ask your question, and I'll do my best to help you!"
+    ]
+  }
+}
