@@ -7,16 +7,96 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-    <div class="container">
+    <!-- Institutional Banner -->
+    <div class="institution-banner">
+        <div class="institution-logo">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" class="vignan-logo">
+                <!-- Graduation Cap -->
+                <polygon points="50,20 10,35 50,50 90,35" fill="#8b5cf6" stroke="#fff" stroke-width="2"/>
+                <polygon points="50,50 10,35 10,45 50,60 90,45 90,35" fill="#6366f1" opacity="0.8"/>
+                <!-- Book -->
+                <rect x="30" y="55" width="40" height="30" fill="#3b82f6" stroke="#fff" stroke-width="2" rx="2"/>
+                <line x1="50" y1="55" x2="50" y2="85" stroke="#fff" stroke-width="2"/>
+                <line x1="30" y1="63" x2="70" y2="63" stroke="#dbeafe" stroke-width="1"/>
+                <line x1="30" y1="70" x2="70" y2="70" stroke="#dbeafe" stroke-width="1"/>
+                <line x1="30" y1="77" x2="70" y2="77" stroke="#dbeafe" stroke-width="1"/>
+                <!-- Star -->
+                <circle cx="50" cy="35" r="8" fill="#fbbf24" stroke="#fff" stroke-width="1.5"/>
+                <text x="50" y="40" font-size="10" fill="#fff" text-anchor="middle" font-weight="bold">V</text>
+            </svg>
+        </div>
+        <div class="institution-info">
+            <div class="institution-name">VIGNAN'S INSTITUTE OF MANAGEMENT AND TECHNOLOGY FOR WOMEN</div>
+            <div class="institution-tagline">An Autonomous Institution, Approved by AICTE and Affiliated to JNTUH</div>
+            <div class="institution-codes">Counselling Codes: ECET/EAMCET-VMTW | PGECET-VMTW1</div>
+        </div>
+        <div class="admission-contact">
+            <span>📞 Admissions: 9652910002/3/4</span>
+        </div>
+    </div>
+
+    <!-- Quick Links Panel -->
+    <div class="quick-links">
+        <h3>Quick Links</h3>
+        <ul>
+            <li><a href="#" onclick="sendQuickMessage('Virtual tour')">🎥 Virtual Tour</a></li>
+            <li><a href="#" onclick="sendQuickMessage('College video')">📹 College Video</a></li>
+            <li><a href="#" onclick="sendQuickMessage('ECAP')">📋 ECAP</a></li>
+            <li><a href="#" onclick="sendQuickMessage('IQAC')">🎓 IQAC</a></li>
+            <li><a href="#" onclick="sendQuickMessage('NIRF')">⭐ NIRF</a></li>
+            <li><a href="#" onclick="sendQuickMessage('AICTE')">✅ AICTE</a></li>
+            <li><a href="#" onclick="sendQuickMessage('NBA')">🏆 NBA</a></li>
+            <li><a href="#" onclick="sendQuickMessage('NAAC')">📊 NAAC</a></li>
+            <li><a href="#" onclick="sendQuickMessage('Alumni')">👥 Alumni</a></li>
+            <li><a href="#" onclick="sendQuickMessage('Student feedback')">💬 Feedback</a></li>
+        </ul>
+    </div>
+
+    <!-- Floating Chatbot Toggle Button -->
+    <div class="chatbot-toggle" id="chatbotToggle" onclick="toggleChat()">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" class="toggle-logo">
+            <!-- Graduation Cap -->
+            <polygon points="50,20 10,35 50,50 90,35" fill="#8b5cf6" stroke="#fff" stroke-width="2"/>
+            <polygon points="50,50 10,35 10,45 50,60 90,45 90,35" fill="#6366f1" opacity="0.8"/>
+            <!-- Book -->
+            <rect x="30" y="55" width="40" height="30" fill="#3b82f6" stroke="#fff" stroke-width="2" rx="2"/>
+            <line x1="50" y1="55" x2="50" y2="85" stroke="#fff" stroke-width="2"/>
+            <line x1="30" y1="63" x2="70" y2="63" stroke="#dbeafe" stroke-width="1"/>
+            <line x1="30" y1="70" x2="70" y2="70" stroke="#dbeafe" stroke-width="1"/>
+            <line x1="30" y1="77" x2="70" y2="77" stroke="#dbeafe" stroke-width="1"/>
+            <!-- Star -->
+            <circle cx="50" cy="35" r="8" fill="#fbbf24" stroke="#fff" stroke-width="1.5"/>
+            <text x="50" y="40" font-size="10" fill="#fff" text-anchor="middle" font-weight="bold">V</text>
+        </svg>
+        <span class="notification-badge" id="notificationBadge">1</span>
+    </div>
+
+    <div class="container" id="chatContainer">
         <!-- Header -->
         <div class="chat-header">
+            <button class="close-chat" onclick="toggleChat()" title="Close chat">✕</button>
             <div class="header-content">
-                <div class="bot-avatar">🎓</div>
+                <div class="bot-avatar">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" class="header-logo">
+                        <!-- Graduation Cap -->
+                        <polygon points="50,20 10,35 50,50 90,35" fill="#8b5cf6" stroke="#fff" stroke-width="2"/>
+                        <polygon points="50,50 10,35 10,45 50,60 90,45 90,35" fill="#6366f1" opacity="0.8"/>
+                        <!-- Book -->
+                        <rect x="30" y="55" width="40" height="30" fill="#3b82f6" stroke="#fff" stroke-width="2" rx="2"/>
+                        <line x1="50" y1="55" x2="50" y2="85" stroke="#fff" stroke-width="2"/>
+                        <line x1="30" y1="63" x2="70" y2="63" stroke="#dbeafe" stroke-width="1"/>
+                        <line x1="30" y1="70" x2="70" y2="70" stroke="#dbeafe" stroke-width="1"/>
+                        <line x1="30" y1="77" x2="70" y2="77" stroke="#dbeafe" stroke-width="1"/>
+                        <!-- Star -->
+                        <circle cx="50" cy="35" r="8" fill="#fbbf24" stroke="#fff" stroke-width="1.5"/>
+                        <text x="50" y="40" font-size="10" fill="#fff" text-anchor="middle" font-weight="bold">V</text>
+                    </svg>
+                </div>
                 <div class="header-text">
-                    <h1>Admission Assistant</h1>
+                    <h1>Vignan's Admission Assistant</h1>
                     <p class="status">
                         <span class="status-dot"></span>
-                        Online - Ready to help
+                        Online - Ready to help 24/7
                     </p>
                 </div>
             </div>
@@ -29,19 +109,23 @@
                 <div class="message-avatar">🤖</div>
                 <div class="message-content">
                     <div class="message-text">
-                        <p><strong>Welcome to our Admission Inquiry System!</strong></p>
-                        <p>I'm here to help you 24/7 with information about:</p>
+                        <p><strong>Welcome to Vignan's Institute Admission Inquiry System!</strong></p>
+                        <p>🎓 <em>An Autonomous Institution for Women</em></p>
+                        <p>I'm your AI assistant for <strong>VIGNAN'S INSTITUTE OF MANAGEMENT AND TECHNOLOGY FOR WOMEN</strong>, ready to help 24/7!</p>
+                        <p><strong>Ask me anything about:</strong></p>
                         <ul>
-                            <li>📚 Courses and Programs</li>
-                            <li>✅ Eligibility Criteria</li>
-                            <li>💰 Fee Structure</li>
-                            <li>📋 Admission Procedures</li>
+                            <li>📚 Courses & Programs (B.Tech, MBA, etc.)</li>
+                            <li>✅ Eligibility & Admission Criteria</li>
+                            <li>💰 Fee Structure & Payment</li>
+                            <li>📋 ECET/EAMCET/PGECET Counselling</li>
                             <li>📄 Required Documents</li>
-                            <li>📅 Important Deadlines</li>
-                            <li>🏆 Scholarships</li>
-                            <li>📞 Contact Information</li>
+                            <li>📅 Important Dates & Deadlines</li>
+                            <li>🏆 Scholarships & Financial Aid</li>
+                            <li>🏠 Hostel & Campus Facilities</li>
+                            <li>⭐ NAAC, NBA, NIRF Rankings</li>
                         </ul>
-                        <p>Feel free to ask me anything about admissions!</p>
+                        <p>📞 <strong>Quick Contact:</strong> 9652910002/3/4</p>
+                        <p>Type your question or use the quick buttons below! 💬</p>
                     </div>
                     <div class="message-time">Just now</div>
                 </div>
@@ -50,7 +134,7 @@
 
         <!-- Quick Suggestions -->
         <div class="quick-suggestions" id="quickSuggestions">
-            <div class="suggestions-label">Quick Questions:</div>
+            <div class="suggestions-label">Try these or type your own:</div>
             <button class="suggestion-btn" onclick="sendQuickMessage('What courses do you offer?')">
                 📚 Courses
             </button>
@@ -70,7 +154,7 @@
             <div class="input-container">
                 <textarea 
                     id="userInput" 
-                    placeholder="Type your question here..." 
+                    placeholder="Ask me anything about admissions... (e.g., 'What courses do you have?')" 
                     rows="1"
                     onkeypress="handleKeyPress(event)"
                 ></textarea>
@@ -85,7 +169,7 @@
     </div>
 
     <!-- Loading Indicator -->
-    <div class="loading-indicator" id="loadingIndicator" style="display: none;">
+    <div class="loading-indicator" id="loadingIndicator">
         <div class="typing-indicator">
             <span></span>
             <span></span>

@@ -1,15 +1,30 @@
 # Admission Inquiry Chatbot System
+## Vignan's Institute of Management and Technology for Women
 
 ## Overview
-An interactive chatbot system designed to handle educational institution admission queries 24/7. The chatbot provides instant, accurate responses about courses, eligibility, fees, and admission procedures.
+An interactive AI chatbot system designed specifically for **VIGNAN'S INSTITUTE OF MANAGEMENT AND TECHNOLOGY FOR WOMEN** to handle admission queries 24/7. The chatbot provides instant, accurate responses about courses, eligibility, fees, EAMCET/ECET counselling, and admission procedures.
+
+### 🎓 Institution Details
+- **Name:** Vignan's Institute of Management and Technology for Women
+- **Status:** Autonomous Institution
+- **Approvals:** AICTE Approved, Affiliated to JNTUH
+- **Accreditations:** NAAC, NBA, NIRF Recognized
+- **Counselling Codes:** 
+  - EAMCET/ECET: **VMTW**
+  - PGECET: **VMTW1**
+- **Admission Contact:** 9652910002, 9652910003, 9652910004
 
 ## Features
-- 🤖 Automated response to common admission queries
+- 🤖 Automated response to admission queries for Vignan's Institute
 - ⏰ Available 24/7 without office hour limitations
-- 📚 Comprehensive information on courses, eligibility, fees, and procedures
-- 💬 User-friendly chat interface
+- 📚 Comprehensive information on B.Tech, MBA, M.Tech programs
+- 💬 User-friendly chat interface with institutional branding
 - 🎯 Pattern-based intelligent response matching
-- 📝 Easy to customize knowledge base
+- 📝 Vignan's specific counselling codes (VMTW/VMTW1)
+- 📞 Direct admission helpline integration (9652910002/3/4)
+- 🏫 NAAC, NBA, NIRF accreditation information
+- 🎓 EAMCET, ECET, PGECET counselling guidance
+- 🏠 Hostel, infrastructure, and placement details
 
 ## Technology Stack
 - **Backend**: Python Flask
@@ -63,13 +78,17 @@ Edit `knowledge_base.json` to add new topics, questions, and responses.
 - Edit `static/script.js` for functionality changes
 
 ## Sample Queries the Chatbot Can Handle
-- Course information
-- Eligibility criteria
-- Fee structure
-- Admission procedures
-- Application deadlines
-- Contact information
-- Document requirements
+- Course information (B.Tech, MBA, M.Tech programs)
+- Eligibility criteria for different programs
+- Fee structure and scholarship details
+- EAMCET/ECET/PGECET counselling codes (VMTW/VMTW1)
+- Admission procedures and document requirements
+- Application deadlines and important dates
+- Hostel facilities and infrastructure
+- NAAC, NBA, NIRF accreditation details
+- Placement and training information
+- Contact information and campus location
+- Virtual tour and college video access
 
 ## Benefits
 - ✅ Reduces staff workload

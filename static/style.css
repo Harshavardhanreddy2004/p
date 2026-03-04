@@ -7,12 +7,264 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #8b5cf6 100%);
+    background-attachment: fixed;
     min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Institutional Header Banner */
+.institution-banner {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+    color: white;
+    padding: 15px 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    z-index: 998;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.institution-logo {
+    display: flex;
+    align-items: center;
+    margin-right: 15px;
+}
+
+.institution-logo svg,
+.institution-logo img {
+    height: 60px;
+    width: 60px;
+    background: white;
+    border-radius: 50%;
+    padding: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Fallback if image not found */
+.institution-logo img:not([src]),
+.institution-logo img[src=""],
+.header-logo:not([src]),
+.header-logo[src=""],
+.toggle-logo:not([src]),
+.toggle-logo[src=""] {
+    display: none;
+}
+
+.institution-logo img::before {
+    content: '🎓';
+    font-size: 40px;
+}
+
+.institution-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.institution-name {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.institution-tagline {
+    font-size: 12px;
+    opacity: 0.95;
+    margin-bottom: 3px;
+}
+
+.institution-codes {
+    font-size: 11px;
+    opacity: 0.9;
+    font-weight: 600;
+}
+
+.admission-contact {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 10px 20px;
+    border-radius: 25px;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+
+.admission-contact span {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.quick-links {
+    position: fixed;
+    top: 100px;
+    left: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    z-index: 997;
+    max-width: 200px;
+}
+
+.quick-links h3 {
+    font-size: 16px;
+    color: #1e3a8a;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #3b82f6;
+    padding-bottom: 8px;
+}
+
+.quick-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.quick-links li {
+    margin-bottom: 10px;
+}
+
+.quick-links a {
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 13px;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.quick-links a:hover {
+    color: #1e3a8a;
+    transform: translateX(5px);
+    font-weight: 600;
+}
+
+/* Animated background elements */
+body::before,
+body::after {
+    content: '';
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    opacity: 0.08;
+    animation: float 25s infinite ease-in-out;
+    pointer-events: none;
+}
+
+body::before {
+    background: white;
+    top: -200px;
+    left: -200px;
+    animation-delay: 0s;
+}
+
+body::after {
+    background: white;
+    bottom: -200px;
+    right: -200px;
+    animation-delay: 12s;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+    }
+    50% {
+        transform: translate(60px, 60px) scale(1.15);
+    }
+}
+
+/* Floating Chatbot Button */
+.chatbot-toggle {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 70px;
+    height: 70px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    transition: all 0.3s ease;
+    border: 3px solid #2563eb;
+    font-size: 35px;
+    animation: bounce 3s infinite;
+    padding: 8px;
+}
+
+.toggle-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+.chatbot-toggle:hover {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+    animation: none;
+}
+
+.chatbot-toggle.active {
+    transform: scale(0.9);
+    animation: none;
+}
+
+/* Notification badge */
+.notification-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: #ef4444;
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    animation: pulse-badge 2s infinite;
+}
+
+@keyframes pulse-badge {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
 }
 
 .container {
@@ -25,20 +277,62 @@ body {
     display: flex;
     flex-direction: column;
     overflow: hidden;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    transform: translateY(calc(100% + 40px));
+    opacity: 0;
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    z-index: 999;
+}
+
+.container.active {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.container.minimized {
+    transform: translateY(calc(100% + 40px));
+    opacity: 0;
+    pointer-events: none;
 }
 
 /* Header Styles */
 .chat-header {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
     color: white;
     padding: 20px;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
 }
 
 .header-content {
     display: flex;
     align-items: center;
     gap: 15px;
+}
+
+.close-chat {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 35px;
+    height: 35px;
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: white;
+    transition: all 0.2s;
+}
+
+.close-chat:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: rotate(90deg);
 }
 
 .bot-avatar {
@@ -51,6 +345,14 @@ body {
     align-items: center;
     justify-content: center;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    padding: 5px;
+}
+
+.header-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 .header-text h1 {
@@ -134,7 +436,7 @@ body {
 }
 
 .bot-message .message-text {
-    background: #ede9fe;
+    background: #dbeafe;
     border-bottom-left-radius: 5px;
 }
 
@@ -147,7 +449,7 @@ body {
 }
 
 .user-message .message-text {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
     color: white;
     border-bottom-right-radius: 5px;
 }
@@ -176,6 +478,21 @@ body {
 
 .user-message .message-text strong {
     color: white;
+}
+
+.message-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.message-image:hover {
+    transform: scale(1.02);
 }
 
 .message-time {
@@ -217,8 +534,8 @@ body {
 }
 
 .suggestion-btn:hover {
-    background: #ede9fe;
-    border-color: #8b5cf6;
+    background: #dbeafe;
+    border-color: #2563eb;
     transform: translateY(-2px);
 }
 
@@ -250,13 +567,13 @@ body {
 
 #userInput:focus {
     outline: none;
-    border-color: #8b5cf6;
+    border-color: #2563eb;
 }
 
 #sendButton {
     width: 48px;
     height: 48px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
     border: none;
     border-radius: 12px;
     color: white;
@@ -271,7 +588,7 @@ body {
 
 #sendButton:hover {
     transform: scale(1.05);
-    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
 }
 
 #sendButton:active {
@@ -296,6 +613,10 @@ body {
 }
 
 /* Loading Indicator */
+.loading-indicator {
+    display: none;
+}
+
 .typing-indicator {
     display: inline-flex;
     gap: 4px;
@@ -308,7 +629,7 @@ body {
 .typing-indicator span {
     width: 8px;
     height: 8px;
-    background: #8b5cf6;
+    background: #2563eb;
     border-radius: 50%;
     animation: typing 1.4s infinite;
 }
@@ -356,10 +677,66 @@ body {
         padding: 0;
     }
 
+    .institution-banner {
+        padding: 10px 15px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .institution-logo img {
+        height: 45px;
+    }
+
+    .institution-info {
+        min-width: auto;
+        width: 100%;
+    }
+
+    .institution-name {
+        font-size: 14px;
+    }
+
+    .institution-tagline {
+        font-size: 10px;
+    }
+
+    .institution-codes {
+        font-size: 9px;
+    }
+
+    .admission-contact {
+        width: 100%;
+        justify-content: center;
+        padding: 8px 15px;
+    }
+
+    .admission-contact span {
+        font-size: 11px;
+    }
+
+    .quick-links {
+        display: none;
+    }
+
     .container {
         height: 100vh;
         border-radius: 0;
         max-width: 100%;
+        bottom: 0;
+        right: 0;
+        left: 0;
+    }
+
+    .container.active {
+        border-radius: 0;
+    }
+
+    .chatbot-toggle {
+        bottom: 20px;
+        right: 20px;
+        width: 60px;
+        height: 60px;
+        font-size: 30px;
     }
 
     .chat-header {
@@ -373,7 +750,7 @@ body {
     }
 
     .header-text h1 {
-        font-size: 20px;
+        font-size: 18px;
     }
 
     .message-content {
@@ -382,6 +759,10 @@ body {
 
     .quick-suggestions {
         flex-wrap: nowrap;
+    }
+
+    .message-image {
+        max-width: 100%;
     }
 }
 

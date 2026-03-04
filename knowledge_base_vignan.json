@@ -1,0 +1,142 @@
+{
+  "greeting": {
+    "patterns": ["hi", "hello", "hey", "good morning", "good afternoon", "good evening", "greetings", "hii", "helo", "start", "help me", "need help"],
+    "responses": [
+      "Hello! Welcome to Vignan's Institute of Management and Technology for Women. I'm here to help you with information about courses, eligibility, fees, and admission procedures at our autonomous institution. How can I assist you today? 📞 Quick Contact: 9652910002/3/4"
+    ],
+    "image": ""
+  },
+  "about": {
+    "patterns": ["about", "about college", "about vignan", "tell me about", "institute", "about institute", "college info", "institution"],
+    "responses": [
+      "🎓 <strong>VIGNAN'S INSTITUTE OF MANAGEMENT AND TECHNOLOGY FOR WOMEN</strong>\n\n✨ An Autonomous Institution\n✅ Approved by AICTE (All India Council for Technical Education)\n🎯 Affiliated to JNTUH (Jawaharlal Nehru Technological University Hyderabad)\n🏆 Accredited by NAAC & NBA\n⭐ Recognized in NIRF Rankings\n\n📍 <strong>Counselling Codes:</strong>\n- ECET/EAMCET: VMTW\n- PGECET: VMTW1\n\nWe are dedicated to empowering women through quality technical and management education.\n\n📞 <strong>Contact Admissions:</strong> 9652910002, 9652910003, 9652910004"
+    ],
+    "image": ""
+  },
+  "courses": {
+    "patterns": ["courses", "programs", "what courses", "available courses", "course offered", "programs offered", "degree programs", "what can i study", "which courses", "what programs", "tell me about courses", "course details", "program details", "study options", "what to study", "subjects", "majors", "degrees", "streams", "btech", "mba", "mtech"],
+    "responses": [
+      "📚 <strong>VIGNAN'S INSTITUTE - PROGRAMS OFFERED</strong>\n\n🎓 <strong>Undergraduate Programs (B.Tech):</strong>\n- Computer Science & Engineering (CSE)\n- Information Technology (IT)\n- Electronics & Communication Engineering (ECE)\n- Electrical & Electronics Engineering (EEE)\n- Civil Engineering\n- Mechanical Engineering\n- Artificial Intelligence & Machine Learning (AI&ML)\n- Computer Science & Business Systems (CSBS)\n\n🎓 <strong>Postgraduate Programs:</strong>\n- MBA (Master of Business Administration)\n- M.Tech (Various Specializations)\n\n📋 <strong>Admission through:</strong>\n- EAMCET (Engineering Agricultural and Medical Common Entrance Test)\n- ECET (Engineering Common Entrance Test)\n- PGECET (Post Graduate Engineering Common Entrance Test)\n\n📞 For detailed program information, call: 9652910002/3/4"
+    ],
+    "image": ""
+  },
+  "eligibility": {
+    "patterns": ["eligibility", "eligible", "qualification", "requirements", "criteria", "who can apply", "minimum marks", "percentage required", "can i apply", "am i eligible", "do i qualify", "qualifications needed", "entry requirements", "admission criteria", "marks needed", "what percentage", "grades required"],
+    "responses": [
+      "📝 <strong>ELIGIBILITY CRITERIA - VIGNAN'S INSTITUTE</strong>\n\n✅ <strong>B.Tech Programs:</strong>\n- Completed Intermediate (10+2) with MPC (Maths, Physics, Chemistry)\n- Minimum 45% aggregate marks (40% for reserved categories)\n- Valid EAMCET/ECET score\n- Female candidates only\n\n✅ <strong>ECET (Lateral Entry):</strong>\n- Diploma in relevant engineering branch\n- Minimum 45% marks\n- Valid ECET score\n\n✅ <strong>MBA Program:</strong>\n- Bachelor's degree in any discipline\n- Minimum 50% aggregate marks\n- Valid ICET score\n\n✅ <strong>M.Tech Programs:</strong>\n- B.Tech/B.E. in relevant branch\n- Minimum 50% marks\n- Valid PGECET score\n\n📌 <strong>Note:</strong> Vignan's Institute is exclusively for women candidates.\n\n📞 For admission counseling: 9652910002/3/4"
+    ],
+    "image": ""
+  },
+  "counselling_codes": {
+    "patterns": ["counselling code", "code", "eamcet code", "ecet code", "pgecet code", "vmtw", "vmtw1", "college code"],
+    "responses": [
+      "🎯 <strong>VIGNAN'S INSTITUTE COUNSELLING CODES</strong>\n\n📋 <strong>For EAMCET/ECET:</strong>\n   Code: <strong>VMTW</strong>\n\n📋 <strong>For PGECET:</strong>\n   Code: <strong>VMTW1</strong>\n\n📌 <strong>Important:</strong> Use these codes during online counselling/web options entry.\n\n🔗 Please verify the code during counselling process on the official website.\n\n📞 For counselling assistance: 9652910002/3/4"
+    ],
+    "image": ""
+  },
+  "fees": {
+    "patterns": ["fees", "fee structure", "cost", "tuition", "how much", "price", "charges", "payment", "affordable", "fee details", "total cost", "expenses", "tuition fees", "how much does it cost", "what is the fee", "fee payment", "money", "expensive", "cheap"],
+    "responses": [
+      "💰 <strong>FEE STRUCTURE - VIGNAN'S INSTITUTE</strong>\n\n📚 <strong>B.Tech Programs (Annual):</strong>\n- Tuition Fee: ₹75,000 - ₹1,00,000\n- Development Fee: ₹10,000\n- Caution Deposit: ₹5,000 (Refundable)\n\n📚 <strong>MBA Program (Annual):</strong>\n- Tuition Fee: ₹80,000 - ₹1,20,000\n\n📚 <strong>M.Tech Programs (Annual):</strong>\n- Tuition Fee: ₹70,000 - ₹90,000\n\n📌 <strong>Additional Charges:</strong>\n- Hostel Fee: ₹60,000 - ₹80,000 per year (optional)\n- Bus Transportation: ₹15,000 - ₹25,000 per year (optional)\n- Exam Fee: As per university norms\n\n🏆 <strong>Scholarships Available!</strong> Fee reimbursement schemes for eligible candidates.\n\n💳 <strong>Payment Options:</strong> Online, DD, Cash accepted\n\n📞 For detailed fee breakup: 9652910002/3/4\n\n<em>Note: Fees are subject to change. Please verify at the time of admission.</em>"
+    ],
+    "image": ""
+  },
+  "admission_procedure": {
+    "patterns": ["admission procedure", "how to apply", "application process", "admission process", "enrollment process", "how do i apply", "apply", "application", "apply now", "admission steps", "how to get admission", "enrollment", "joining process", "admission form", "application form", "how can i join", "steps to apply", "procedure"],
+    "responses": [
+      "📋 <strong>ADMISSION PROCESS - VIGNAN'S INSTITUTE</strong>\n\n<strong>Step 1: Entrance Exam</strong>\n✓ Appear for EAMCET/ECET/PGECET/ICET\n✓ Check your rank and score\n\n<strong>Step 2: Counselling</strong>\n✓ Register for online counselling\n✓ Enter web options with code: <strong>VMTW</strong> or <strong>VMTW1</strong>\n✓ Attend certificate verification\n\n<strong>Step 3: Seat Allotment</strong>\n✓ Check seat allotment order\n✓ Download allotment letter\n\n<strong>Step 4: College Reporting</strong>\n✓ Visit Vignan's campus with documents\n✓ Pay admission fee\n✓ Complete admission formalities\n\n<strong>Step 5: Classes Begin</strong>\n✓ Attend orientation program\n✓ Receive student ID and materials\n✓ Start your academic journey!\n\n📞 <strong>Admission Helpline:</strong> 9652910002, 9652910003, 9652910004\n\n🌐 Visit our campus or call for direct admission queries."
+    ],
+    "image": ""
+  },
+  "documents": {
+    "patterns": ["documents", "documents required", "what documents", "papers needed", "certificates", "documentation", "required documents", "which documents", "what papers", "certificates needed", "what to submit", "document list", "papers required", "marksheets", "transcripts"],
+    "responses": [
+      "📄 <strong>REQUIRED DOCUMENTS - VIGNAN'S INSTITUTE ADMISSION</strong>\n\n✅ <strong>Academic Documents:</strong>\n- SSC (10th) Certificate & Marks Memo\n- Intermediate (12th) Certificate & Marks Memo\n- Transfer Certificate (TC)\n- Study Certificate\n- Migration Certificate (if applicable)\n\n✅ <strong>Entrance Exam:</strong>\n- EAMCET/ECET/PGECET Hall Ticket\n- Rank Card\n- Allotment Order (from counselling)\n\n✅ <strong>Identity & Category:</strong>\n- Aadhar Card\n- Passport size photographs (10 copies)\n- Caste Certificate (if applicable - SC/ST/BC/EBC)\n- Income Certificate (for fee reimbursement)\n\n✅ <strong>Others:</strong>\n- Residence Certificate\n- Bonafide Certificate\n- Physical Fitness Certificate\n\n📌 <strong>Important:</strong> Bring both original and 2 sets of photocopies of all documents.\n\n📞 For document verification queries: 9652910002/3/4"
+    ],
+    "image": ""
+  },
+  "deadline": {
+    "patterns": ["deadline", "last date", "when", "application deadline", "admission deadline", "closing date", "important dates", "dates", "when to apply", "final date", "submission date", "time limit", "due date", "schedule", "calendar", "timelines"],
+    "responses": [
+      "📅 <strong>IMPORTANT DATES - VIGNAN'S INSTITUTE 2026-27</strong>\n\n🎯 <strong>EAMCET Counselling:</strong>\n- Web Options: July 2026\n- Certificate Verification: July-August 2026\n- Seat Allotment: August 2026\n\n🎯 <strong>ECET Counselling:</strong>\n- Similar timeline as EAMCET\n\n🎯 <strong>PGECET Counselling:</strong>\n- Usually in August-September 2026\n\n🎯 <strong>Academic Session:</strong>\n- Classes Begin: September 2026 (tentative)\n- Orientation: First week of classes\n\n📌 <strong>Note:</strong> Dates are subject to official notifications from JNTUH and state government.\n\n🔔 <strong>Stay Updated:</strong> Check official websites regularly or contact us.\n\n📞 For latest updates: 9652910002/3/4"
+    ],
+    "image": ""
+  },
+  "scholarship": {
+    "patterns": ["scholarship", "financial aid", "discount", "concession", "merit scholarship", "need based", "scholarships available", "fee waiver", "financial help", "financial assistance", "free education", "reduced fees", "scholarship programs", "aid", "reimbursement"],
+    "responses": [
+      "🏆 <strong>SCHOLARSHIPS & FEE REIMBURSEMENT - VIGNAN'S INSTITUTE</strong>\n\n💰 <strong>Government Fee Reimbursement:</strong>\n- Available for eligible BC/SC/ST/EBC/Minority candidates\n- Income criteria: Annual income below ₹2,00,000\n- Covers full/partial tuition fee\n- Applied through TS ePASS portal\n\n🎓 <strong>Merit Scholarships:</strong>\n- EAMCET Toppers: Special scholarships\n- Academic Excellence Awards\n- Performance-based scholarships during course\n\n💡 <strong>Other Financial Assistance:</strong>\n- Central Government Scholarships\n- Minority Scholarships\n- Post-Matric Scholarships\n- Girl Child Incentives\n\n📝 <strong>How to Apply:</strong>\n1. Register on TS ePASS website\n2. Upload required documents\n3. Select Vignan's Institute\n4. Track application status\n\n📌 <strong>Documents Needed:</strong>\n- Income Certificate\n- Caste Certificate\n- Bank Account Details\n- Aadhar Card\n\n📞 For scholarship guidance: 9652910002/3/4"
+    ],
+    "image": ""
+  },
+  "contact": {
+    "patterns": ["contact", "phone", "email", "address", "location", "reach", "call", "visit", "contact details", "phone number", "email id", "how to reach", "where are you", "contact information", "get in touch", "contact you", "office address"],
+    "responses": [
+      "📞 <strong>CONTACT VIGNAN'S INSTITUTE</strong>\n\n📍 <strong>Address:</strong>\nVignan's Institute of Management and Technology for Women\nGhatkesar, Hyderabad\nTelangana, India\n\n📞 <strong>Admission Helpline:</strong>\n- 9652910002\n- 9652910003\n- 9652910004\n\n📧 <strong>Email:</strong>\n- admissions@vignanvmtw.ac.in\n- info@vignanvmtw.ac.in\n\n🌐 <strong>Website:</strong>\n- www.vignanvmtw.ac.in\n\n🕐 <strong>Office Hours:</strong>\nMonday to Saturday: 9:00 AM - 5:00 PM\nSunday & Holidays: Closed\n\n📍 <strong>How to Reach:</strong>\n- Located near Ghatkesar\n- Well connected by road\n- Transport facility available from major areas\n\n💬 Feel free to call our admission helpline for any queries!"
+    ],
+    "image": ""
+  },
+  "hostel": {
+    "patterns": ["hostel", "accommodation", "housing", "residence", "dormitory", "stay", "lodging", "hostel facilities", "rooms", "where to stay", "boarding", "hostel fees", "mess", "residential"],
+    "responses": [
+      "🏠 <strong>HOSTEL & ACCOMMODATION - VIGNAN'S INSTITUTE</strong>\n\n✨ <strong>Hostel Facilities:</strong>\n- Separate hostel for girls within campus\n- 24/7 security with CCTV surveillance\n- Lady wardens and security staff\n- Well-furnished rooms (2/3/4 sharing)\n- Individual cots, cupboards, study tables\n- Attached/common washrooms\n- Hot water facility\n- Wi-Fi connectivity\n- Recreation room with TV\n- Indoor games facility\n- Laundry service\n\n🍽️ <strong>Mess Facilities:</strong>\n- Hygienic vegetarian food\n- 4 meals per day (Breakfast, Lunch, Snacks, Dinner)\n- Menu changes daily\n- Special food during festivals\n\n💰 <strong>Hostel Fees (Annual):</strong>\n- Non-AC Rooms (4 sharing): ₹60,000\n- Non-AC Rooms (3 sharing): ₹70,000\n- Non-AC Rooms (2 sharing): ₹80,000\n- Includes accommodation + food\n- Caution deposit: ₹10,000 (refundable)\n\n📋 <strong>Hostel Admission:</strong>\n- First come, first served basis\n- Limited seats available\n- Apply early during admission process\n\n📞 For hostel inquiries: 9652910002/3/4"
+    ],
+    "image": ""
+  },
+  "accreditation": {
+    "patterns": ["naac", "nba", "nirf", "ranking", "accreditation", "recognition", "aicte", "approval", "accredited", "iqac", "quality"],
+    "responses": [
+      "⭐ <strong>ACCREDITATIONS & RECOGNITIONS - VIGNAN'S INSTITUTE</strong>\n\n🏆 <strong>NAAC (National Assessment and Accreditation Council)</strong>\n   - Accredited with good grade\n   - Focused on quality education\n\n🏆 <strong>NBA (National Board of Accreditation)</strong>\n   - Programs accredited by NBA\n   - Meets national quality standards\n\n🏆 <strong>NIRF (National Institutional Ranking Framework)</strong>\n   - Recognized in NIRF rankings\n   - Competing among top institutions\n\n✅ <strong>AICTE Approval</strong>\n   - Approved by All India Council for Technical Education\n   - All programs are AICTE recognized\n\n🎯 <strong>JNTUH Affiliation</strong>\n   - Affiliated to Jawaharlal Nehru Technological University Hyderabad\n   - Autonomous status granted\n\n📊 <strong>IQAC (Internal Quality Assurance Cell)</strong>\n   - Active quality monitoring\n   - Continuous improvement initiatives\n\n🎓 <strong>Autonomous Institution</strong>\n   - Freedom to design curriculum\n   - Flexibility in examination patterns\n   - Better academic environment\n\n📞 For more details: 9652910002/3/4"
+    ],
+    "image": ""
+  },
+  "virtual_tour": {
+    "patterns": ["virtual tour", "campus tour", "video tour", "college video", "campus video", "ecap", "tour"],
+    "responses": [
+      "🎥 <strong>VIRTUAL TOUR - VIGNAN'S INSTITUTE</strong>\n\n✨ Experience our campus virtually!\n\n📹 <strong>Available Resources:</strong>\n- Virtual Campus Tour\n- College Video Presentation\n- Infrastructure Walkthrough\n- Lab Facilities Showcase\n- Hostel & Mess Tour\n- Sports & Recreation Facilities\n\n🌐 <strong>How to Access:</strong>\n- Visit our official website: www.vignanvmtw.ac.in\n- Check our YouTube channel\n- Request virtual tour link from admissions office\n\n📱 <strong>ECAP (Education Career And Placement)</strong>\n- Online admission portal\n- Student information system\n- Course materials access\n\n📞 For virtual tour link or campus visit: 9652910002/3/4\n\n💡 <strong>Or visit us in person!</strong> We welcome you to experience our campus firsthand."
+    ],
+    "image": ""
+  },
+  "placement": {
+    "patterns": ["placement", "placements", "jobs", "career", "companies", "recruitment", "salary", "package", "campus placement", "job opportunities"],
+    "responses": [
+      "💼 <strong>PLACEMENTS & CAREERS - VIGNAN'S INSTITUTE</strong>\n\n🎯 <strong>Placement Highlights:</strong>\n- Dedicated Training & Placement Cell\n- 100+ companies visiting for campus recruitment\n- Strong industry connections\n- Regular placement drives\n\n🏢 <strong>Recruiting Companies:</strong>\n- Top IT companies (TCS, Infosys, Wipro, Cognizant, etc.)\n- Core engineering companies\n- Banking & Finance sectors\n- Startups and MNCs\n\n💰 <strong>Package Range:</strong>\n- Average: ₹3.5 - ₹5 LPA\n- Highest: ₹12+ LPA\n- Multiple offers to deserving candidates\n\n📈 <strong>Pre-Placement Training:</strong>\n- Aptitude & Reasoning\n- Technical Skills Development\n- Soft Skills & Communication\n- Mock Interviews\n- Resume Building\n\n🎓 <strong>Internship Opportunities:</strong>\n- Industry internships arranged\n- Summer training programs\n- Live project exposure\n\n📞 For placement details: 9652910002/3/4"
+    ],
+    "image": ""
+  },
+  "infrastructure": {
+    "patterns": ["infrastructure", "facilities", "campus", "labs", "library", "classrooms", "sports", "building"],
+    "responses": [
+      "🏛️ <strong>INFRASTRUCTURE & FACILITIES - VIGNAN'S INSTITUTE</strong>\n\n📚 <strong>Academic Facilities:</strong>\n- Spacious, well-ventilated classrooms\n- Smart classrooms with digital boards\n- Well-equipped laboratories for all branches\n- Central library with vast book collection\n- Digital library with e-resources\n- High-speed Wi-Fi campus\n\n💻 <strong>Technical Facilities:</strong>\n- Computer labs with latest configurations\n- Internet connectivity (24/7)\n- Software labs with licensed software\n- Project labs for final year students\n\n🏃 <strong>Sports & Recreation:</strong>\n- Indoor games facility\n- Outdoor sports ground\n- Gymnasium\n- Cultural activity hall\n- Annual sports meet & cultural fest\n\n🍽️ <strong>Other Amenities:</strong>\n- Hygienic cafeteria\n- Medical facility with first aid\n- Banking & ATM facilities\n- Transport facility from various locations\n- Ample parking space\n\n🌳 <strong>Campus:</strong>\n- Green and eco-friendly campus\n- Peaceful learning environment\n- Safe and secure for women\n\n📞 Visit us to see facilities: 9652910002/3/4"
+    ],
+    "image": ""
+  },
+  "alumni": {
+    "patterns": ["alumni", "past students", "old students", "alumni network", "alumni association"],
+    "responses": [
+      "👥 <strong>ALUMNI - VIGNAN'S INSTITUTE</strong>\n\n🎓 <strong>Alumni Network:</strong>\n- Strong alumni community across India and abroad\n- Working in top MNCs and government organizations\n- Entrepreneurs and business leaders\n- Higher education achievers\n\n🤝 <strong>Alumni Association:</strong>\n- Active alumni association\n- Regular alumni meets\n- Mentorship programs for current students\n- Industry connect through alumni\n\n💡 <strong>Alumni Contributions:</strong>\n- Guest lectures and workshops\n- Placement assistance\n- Scholarship funds\n- Career guidance\n\n📱 <strong>Stay Connected:</strong>\n- Alumni portal for networking\n- Social media groups\n- Annual alumni reunion\n\n📞 For alumni related queries: 9652910002/3/4\n\n<em>Join the legacy of successful Vignan's women leaders!</em>"
+    ],
+    "image": ""
+  },
+  "feedback": {
+    "patterns": ["feedback", "student feedback", "review", "complaint", "suggestion", "stakeholder feedback"],
+    "responses": [
+      "💬 <strong>FEEDBACK & SUGGESTIONS - VIGNAN'S INSTITUTE</strong>\n\n📝 <strong>We Value Your Feedback!</strong>\n\nVignan's Institute has dedicated feedback mechanisms:\n\n✅ <strong>Student Online Feedback</strong>\n   - Confidential feedback system\n   - Rate faculty and course quality\n   - Infrastructure feedback\n\n✅ <strong>Stakeholder's Feedback Portal</strong>\n   - For parents and guardians\n   - Industry feedback\n   - Alumni suggestions\n\n📊 <strong>Feedback Areas:</strong>\n- Teaching methodology\n- Infrastructure and facilities\n- Administrative services\n- Placement activities\n- Overall campus experience\n\n🎯 <strong>Action Taken:</strong>\n- Regular feedback analysis\n- Continuous improvement measures\n- Transparent communication\n\n🌐 <strong>Access Feedback Portal:</strong>\nAvailable on college website or contact:\n📞 9652910002/3/4\n\n<em>Your feedback helps us improve!</em>"
+    ],
+    "image": ""
+  },
+  "farewell": {
+    "patterns": ["bye", "goodbye", "thanks", "thank you", "that's all", "no more questions", "exit", "done", "ok bye", "see you", "tata", "thankyou"],
+    "responses": [
+      "Thank you for connecting with Vignan's Institute of Management and Technology for Women! 🎓\n\nIf you have more questions, feel free to reach out:\n📞 9652910002/3/4\n🌐 www.vignanvmtw.ac.in\n\nBest wishes for your admission journey! We look forward to welcoming you to Vignan's family. 💜\n\n<em>Empowering Women Through Education!</em>"
+    ],
+    "image": ""
+  },
+  "default": {
+    "patterns": [],
+    "responses": [
+      "I understand you have a question about Vignan's Institute admissions, but I'm not sure I understood that correctly. \n\nI can help you with:\n\n- 📚 Courses & Programs (B.Tech, MBA, M.Tech)\n- ✅ Eligibility & EAMCET/ECET Counselling\n- 💰 Fee Structure & Scholarships\n- 📋 Admission Process (Use code: VMTW/VMTW1)\n- 📄 Required Documents\n- 📅 Important Deadlines\n- 🏆 NAAC, NBA, NIRF Accreditations\n- 🏠 Hostel & Campus Facilities\n- 💼 Placements & Training\n- 📞 Contact: 9652910002/3/4\n\nPlease try asking your question in a different way!"
+    ],
+    "image": ""
+  }
+}

@@ -22,22 +22,49 @@ knowledge_base = load_knowledge_base()
 def find_best_match(user_message):
     """
     Find the best matching response based on user input
-    Uses pattern matching to identify intent
+    Uses enhanced pattern matching with scoring to identify intent
     """
     user_message = user_message.lower().strip()
     
+    # Remove punctuation and extra spaces
+    user_message = re.sub(r'[?!.,]', '', user_message)
+    user_words = set(user_message.split())
+    
+    best_match = None
+    best_score = 0
+    
     # Check each category in knowledge base
     for category, data in knowledge_base.items():
+        if category == 'default':
+            continue
+            
         patterns = data.get('patterns', [])
+        category_score = 0
         
         # Check if any pattern matches the user message
         for pattern in patterns:
-            if pattern.lower() in user_message:
-                responses = data.get('responses', [])
-                if responses:
-                    return responses[0]
+            pattern_lower = pattern.lower()
+            pattern_words = set(pattern_lower.split())
+            
+            # Exact phrase match (highest priority)
+            if pattern_lower in user_message:
+                category_score = max(category_score, 100)
+            # Check for word overlap
+            elif pattern_words.intersection(user_words):
+                # Score based on percentage of matching words
+                overlap = len(pattern_words.intersection(user_words))
+                score = (overlap / len(pattern_words)) * 80
+                category_score = max(category_score, score)
+        
+        # Update best match if this category scored higher
+        if category_score > best_score and category_score > 30:  # Threshold
+            best_score = category_score
+            best_match = data.get('responses', [])[0] if data.get('responses') else None
     
-    # Return default response if no match found
+    # Return best match or default response
+    if best_match:
+        return best_match
+    
     default_responses = knowledge_base.get('default', {}).get('responses', [])
     return default_responses[0] if default_responses else "I'm sorry, I couldn't understand that. Could you please rephrase your question?"
 

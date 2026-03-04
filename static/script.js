@@ -1,5 +1,35 @@
 // Global variables
 let isTyping = false;
+let isChatOpen = false;
+
+// Toggle chat window
+function toggleChat() {
+    const chatContainer = document.getElementById('chatContainer');
+    const chatbotToggle = document.getElementById('chatbotToggle');
+    const notificationBadge = document.getElementById('notificationBadge');
+    
+    isChatOpen = !isChatOpen;
+    
+    if (isChatOpen) {
+        chatContainer.classList.add('active');
+        chatContainer.classList.remove('minimized');
+        chatbotToggle.classList.add('active');
+        
+        // Hide notification badge when opened
+        if (notificationBadge) {
+            notificationBadge.style.display = 'none';
+        }
+        
+        // Focus on input when opened
+        setTimeout(() => {
+            document.getElementById('userInput').focus();
+        }, 400);
+    } else {
+        chatContainer.classList.remove('active');
+        chatContainer.classList.add('minimized');
+        chatbotToggle.classList.remove('active');
+    }
+}
 
 // Auto-resize textarea as user types
 document.getElementById('userInput').addEventListener('input', function() {
@@ -32,35 +62,12 @@ function getCurrentTime() {
     });
 }
 
-// Add message to chat
+// Add message to chat (legacy function - calls new one)
 function addMessage(text, isUser = false) {
-    const chatMessages = document.getElementById('chatMessages');
-    const messageDiv = document.createElement('div');
-    messageDiv.className = `message ${isUser ? 'user-message' : 'bot-message'}`;
-    
-    const avatar = isUser ? '👤' : '🤖';
-    const time = getCurrentTime();
-    
-    // Format the message text (preserve line breaks and formatting)
-    const formattedText = formatMessage(text);
-    
-    messageDiv.innerHTML = `
-        <div class="message-avatar">${avatar}</div>
-        <div class="message-content">
-            <div class="message-text">
-                ${formattedText}
-            </div>
-            <div class="message-time">${time}</div>
-        </div>
-    `;
-    
-    chatMessages.appendChild(messageDiv);
-    
-    // Scroll to bottom
-    chatMessages.scrollTop = chatMessages.scrollHeight;
+    addMessageWithImage(text, '', isUser);
 }
 
-// Format message text (convert \n to <br>, preserve formatting)
+// Format message text (convert \n to <br>, preserve formatting, handle images)
 function formatMessage(text) {
     // Split by double newlines for paragraphs
     const paragraphs = text.split('\n\n');
@@ -88,6 +95,38 @@ function formatMessage(text) {
     });
     
     return formatted;
+}
+
+// Add message with optional image support
+function addMessageWithImage(text, imageUrl = '', isUser = false) {
+    const chatMessages = document.getElementById('chatMessages');
+    const messageDiv = document.createElement('div');
+    messageDiv.className = `message ${isUser ? 'user-message' : 'bot-message'}`;
+    
+    const avatar = isUser ? '👤' : '🤖';
+    const time = getCurrentTime();
+    
+    // Format the message text (preserve line breaks and formatting)
+    const formattedText = formatMessage(text);
+    
+    // Add image if URL provided
+    const imageHtml = imageUrl ? `<img src="${imageUrl}" alt="College Image" class="message-image" />` : '';
+    
+    messageDiv.innerHTML = `
+        <div class="message-avatar">${avatar}</div>
+        <div class="message-content">
+            <div class="message-text">
+                ${imageHtml}
+                ${formattedText}
+            </div>
+            <div class="message-time">${time}</div>
+        </div>
+    `;
+    
+    chatMessages.appendChild(messageDiv);
+    
+    // Scroll to bottom
+    chatMessages.scrollTop = chatMessages.scrollHeight;
 }
 
 // Show typing indicator
@@ -183,13 +222,21 @@ async function sendMessage() {
 
 // Initialize
 document.addEventListener('DOMContentLoaded', function() {
-    // Focus on input field
-    document.getElementById('userInput').focus();
+    // Start with chat closed
+    const chatContainer = document.getElementById('chatContainer');
+    chatContainer.classList.add('minimized');
+    
+    // Show notification badge to indicate chatbot is available
+    const notificationBadge = document.getElementById('notificationBadge');
+    if (notificationBadge) {
+        notificationBadge.style.display = 'flex';
+    }
     
     // Add event listener to send button
     document.getElementById('sendButton').addEventListener('click', sendMessage);
     
     console.log('Chatbot initialized successfully!');
+    console.log('Click the chatbot icon to start chatting!');
 });
 
 // Handle page visibility change (pause/resume animations when tab is inactive)
